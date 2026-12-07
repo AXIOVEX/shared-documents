@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Using AI Responsibly slide deck: title slide footer now carries the Axiovex Systems copyright line (build of 2026-12-07 10:11).
+
+
 ### Added
 - Session materials "Using AI Responsibly" — December 7, 2026 — the slide deck (`docs/using-ai-responsibly-nmnla-2026-12-07.pdf`, 21 pages) and the vendor terms handout (`docs/using-ai-responsibly-terms-handout.pdf`, 2 pages) from the session presented at the Northern Michigan Nursery and Landscape Association Year-End Celebration in Traverse City: shadow AI, the account question, a written AI policy, prompt injection, and the checking habit, closing with three actions for the week. Built from the session package HTML with WeasyPrint. Listed in `docs.json` (orders 8 and 9) for the axiovexsystems.com/documents sync; served at the stable addresses https://axiovexsystems.com/documents/files/using-ai-responsibly-nmnla-2026-12-07.pdf and https://axiovexsystems.com/documents/files/using-ai-responsibly-terms-handout.pdf.
 - Whitepaper "VEXA, a Projected Constraints Stack by Axiovex Systems" (v1.0), November 4, 2026 (`docs/VEXA-WHITEPAPER-2026-11-04.pdf`): the epistemic stack behind Axiovex's research programs, with append-only claim ledgers, generated matrices and maps, a verification gate, and a spatial interface for Quest 3. The canonical source lives in AXIOVEX/vexa (`whitepaper/VEXA-WHITEPAPER-2026-11-04.pdf`); this repository carries the published copy, byte-identical to the source (SHA-256 verified at publication). Listed in `docs.json` (order 7) for the axiovexsystems.com/documents sync; served at the stable address https://axiovexsystems.com/documents/files/VEXA-WHITEPAPER-2026-11-04.pdf.
