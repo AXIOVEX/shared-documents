@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- Axiovex Capability Statement, Version 11 — December 7, 2026 (`docs/axiovex-capability-statement.pdf`) — two corrections from the weekly review of December 7, 2026. The pilot shape is restated to the November 24, 2026 form carried on the Arcturus page: 25 or more employers convened at RCU in Rochester, training grounded at Job Corps centers in Detroit and Flint, a first cohort of 20–30 participants, and first pathways in cybersecurity and teacher apprenticeship, replacing the superseded shape (10–20 employers, one occupation family) in both the Program design & measurement bullet and the "Small first, scaled on evidence" differentiator. The leadership line now gives Rockson Arnold his canonical title, "Rockson Arnold, Co-Founder & Chief of Strategy", in the same form the statement presents Tristen Pierson. New SHA-256: 07eba3f0ec4b0a399275db5902964b0db97e038e2815ea780a889e812912158a (1 page, 157,518 bytes). `MANIFEST.json` updated to match. Served at the same stable address: https://axiovexsystems.com/documents/files/axiovex-capability-statement.pdf.
 - Using AI Responsibly slide deck: title slide footer now carries the Axiovex Systems copyright line (build of 2026-12-07 10:11).
 
 
