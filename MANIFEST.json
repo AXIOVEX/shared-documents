@@ -108,9 +108,10 @@
    "source": "Using AI Responsibly session package (HTML deck, WeasyPrint build), NMNLA Year-End Celebration, December 7, 2026",
    "version": "v1.0",
    "contentDate": "2026-12-07",
-   "bytes": 111589,
-   "sha256": "c32c19eb3b3393e481bb3e76774e21eaeb39d6aa15d7a75f119821bc1ec5a8f6",
+   "bytes": 111834,
+   "sha256": "036d3031ec02143aca6afbfcbf1574f8198e8082f5046c9594b6a70fcc9c5b87",
    "pages": 21,
+   "note": "Re-issued December 7, 2026 (notice fix N-2): the title slide footer now carries the copyright line \"© 2026 Axiovex Systems, LLC. All rights reserved.\"; no other content changed, version remains v1.0. SHA-256 re-verified at republication.",
    "tagged": false,
    "language": "en"
   },
@@ -120,9 +121,10 @@
    "source": "Using AI Responsibly session package (HTML handout, WeasyPrint build), NMNLA Year-End Celebration, December 7, 2026",
    "version": "v1.0",
    "contentDate": "2026-12-07",
-   "bytes": 89903,
-   "sha256": "d3802786f7ee914a2e94ddae609d76b90061fedbc4bfcb6823178b14731b0235",
+   "bytes": 90163,
+   "sha256": "915a872dee373a434abbeb18da0220cbfa1df9f18663e6684c7db76d7cacf1cf",
    "pages": 2,
+   "note": "Re-issued December 7, 2026 (notice fix N-2): both page footers now carry the copyright line \"© 2026 Axiovex Systems, LLC. All rights reserved.\"; no other content changed, version remains v1.0. SHA-256 re-verified at republication.",
    "tagged": false,
    "language": "en"
   }
