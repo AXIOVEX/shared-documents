@@ -1,6 +1,6 @@
 {
  "manifestVersion": 1,
- "generated": "2026-12-07",
+ "generated": "2026-12-12",
  "scope": "Root-level published documents of AXIOVEX/shared-documents — the docs.json collection mirrored to axiovexsystems.com/documents and to the GitHub Pages mirror. The docs/workforce/ tree keeps its own manifest (docs/workforce/manifest.json).",
  "documents": [
   {
@@ -54,10 +54,10 @@
    "file": "docs/axiovex-capability-statement.pdf",
    "title": "Capability Statement",
    "source": "src/capability-statement/index.html",
-   "version": "Version 11",
-   "contentDate": "2026-12-07",
-   "bytes": 157518,
-   "sha256": "07eba3f0ec4b0a399275db5902964b0db97e038e2815ea780a889e812912158a",
+   "version": "Version 12",
+   "contentDate": "2026-12-12",
+   "bytes": 156304,
+   "sha256": "4e1acbfa3210da2192c85432b4be5012d8a0639d109d1409db5433752e0c05f6",
    "pages": 1,
    "tagged": true,
    "language": "en",
