@@ -52,7 +52,7 @@ ul.sq li::before { content:""; position:absolute; left:0; top:4.5px; width:6px; 
 
 /* ---------- codes + info grids ---------- */
 .codes { display:grid; grid-template-columns:1fr 1fr 1fr; column-gap:18px; margin:0 0 3px; }
-.codes p { font-size:8.4pt; line-height:1.27; margin:0 0 2.5px; }
+.codes p { font-size:8.2pt; line-height:1.22; margin:0 0 2px; }
 .codes b { color:var(--navy); }
 .codes .prim { color:var(--steel); font-weight:700; font-size:8pt; letter-spacing:.6px; }
 
@@ -64,6 +64,10 @@ ul.sq li::before { content:""; position:absolute; left:0; top:4.5px; width:6px; 
 
 .cyber { font-size:8.45pt; line-height:1.26; margin:0; }
 .cyber b { font-size:8pt; letter-spacing:1.8px; color:var(--steel); text-transform:uppercase; }
+/* SAM9-02 proposed spacing tightening to hold one page */
+main{padding-top:.78in} p.prose,ul.sq li,.panel p{font-size:7.95pt;line-height:1.17}
+ul.sq li{margin-bottom:2px}.panel{margin-bottom:4px;padding-top:4px}.panel p{margin-bottom:4px}
+h2.sec{margin-bottom:2.5px}.info p{font-size:8.1pt;line-height:1.18}.cyber{font-size:8.1pt}
 </style>
 </head>
 <body>
@@ -84,7 +88,7 @@ ul.sq li::before { content:""; position:absolute; left:0; top:4.5px; width:6px; 
       <li><b>Workforce intelligence</b> &mdash; the Michigan Workforce Intelligence report, published monthly, and Axiovex Signals, updated daily &mdash; both built entirely on public data (BLS, the Federal Reserve&rsquo;s FRED database, WARN filings, and state releases).</li>
       <li><b>AI education &amp; training</b> &mdash; AI 101 and applied AI sessions for employers and professionals: plain language, hands-on, and judged by what participants can do afterward, not by attendance.</li>
       <li><b>AI adoption &amp; systems</b> &mdash; adoption planning, and custom AI systems designed and built to fit the way the organization actually runs.</li>
-      <li><b>Program design &amp; measurement</b> &mdash; workforce programs designed around placements and measured outcomes from day one. Pilot design: 25 or more employers convened at RCU in Rochester, training grounded at Job Corps centers in Detroit and Flint, a first cohort of 20&ndash;30 participants, and first pathways in cybersecurity and teacher apprenticeship &mdash; small on purpose, proven before it scales.</li>
+      <li><b>Program design &amp; measurement</b> &mdash; workforce programs designed around placements and measured outcomes from day one. Proposed pilot design: a first cohort that would be anchored at RCU in Rochester, with training grounded at Job Corps centers in Detroit and Flint, planning targets of 25 or more employers and 20&ndash;30 participants, and first pathways in cybersecurity and teacher apprenticeship. The cohort has not launched.</li>
     </ul>
 
     <h2 class="sec">Differentiators</h2>
@@ -94,7 +98,7 @@ ul.sq li::before { content:""; position:absolute; left:0; top:4.5px; width:6px; 
           <h3>Feasible &mdash; or the blocker is named</h3>
           <p>Every plan is checked against every documented limit before commitments are made. If no workable plan exists under the model, the answer names the constraints that block it, so the real problem gets fixed first.</p>
           <h3>Small first, scaled on evidence</h3>
-          <p>Deliberately small: 25 or more employers convened at RCU, a first cohort of 20&ndash;30 participants, and two first pathways, cybersecurity and teacher apprenticeship; results are measured and reported before anything grows.</p>
+          <p>Deliberately small: planning targets of 25 or more employers and 20&ndash;30 participants, and two first pathways, cybersecurity and teacher apprenticeship. The cohort has not launched; results would be measured and reported before anything grows.</p>
           <h3>The boundary is Axiovex&rsquo;s job</h3>
           <p>Organizations are isolated from each other on our side, by design: least-data release to agents, agent attestation, per-organization agent policies, and a disclosure log of agent accesses. Your data stays yours, no matter what AI tools another organization uses.</p>
         </div>
@@ -122,15 +126,18 @@ ul.sq li::before { content:""; position:absolute; left:0; top:4.5px; width:6px; 
     <div class="codes">
       <div>
         <p><b>541611</b> Management &amp; workforce-planning consulting &mdash; <span class="prim">PRIMARY</span></p>
+        <p><b>518210</b> Data processing &amp; data products</p>
+        <p><b>541511</b> Custom computer programming</p>
+      </div>
+      <div>
+        <p><b>541512</b> Computer &amp; AI systems design</p>
+        <p><b>541519</b> Other computer related services</p>
         <p><b>541612</b> Human resources consulting</p>
       </div>
       <div>
-        <p><b>611430</b> Professional &amp; management development training</p>
-        <p><b>541512</b> Computer &amp; AI systems design</p>
-      </div>
-      <div>
-        <p><b>518210</b> Data processing &amp; data products</p>
+        <p><b>541715</b> Research &amp; studies in the physical sciences</p>
         <p><b>541720</b> Research &amp; studies in the social sciences</p>
+        <p><b>611430</b> Professional &amp; management development training</p>
       </div>
     </div>
 
@@ -160,7 +167,7 @@ ul.sq li::before { content:""; position:absolute; left:0; top:4.5px; width:6px; 
   </main>
 
   <footer class="band">
-    <span>&copy; 2026 Axiovex Systems, LLC. All rights reserved. &middot; Version 12 &middot; December 12, 2026</span>
+    <span>&copy; 2026 Axiovex Systems, LLC. All rights reserved. &middot; Version 13 &middot; December 17, 2026</span>
     <a href="https://axiovexsystems.com">axiovexsystems.com</a>
   </footer>
 </div>
